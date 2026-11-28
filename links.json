@@ -10,6 +10,89 @@
   ],
   "issues": [
     {
+      "no": "049",
+      "title": "다이소 겨울 입술",
+      "date": "2026-11-29",
+      "cat": "fashion",
+      "permalink": "https://www.instagram.com/p/DgTZ9psEpK9/",
+      "media_id": "",
+      "cover": "covers/049.webp",
+      "items": [
+        {
+          "name": "다이소 · 후시덤 큐어 립 마스크",
+          "brand": "다이소",
+          "product": "후시덤 큐어 립 마스크",
+          "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1079336",
+          "aff": false,
+          "img": "items/049/1.webp",
+          "no": "049",
+          "cat": "fashion",
+          "issue": "다이소 겨울 입술",
+          "idx": 1
+        },
+        {
+          "name": "다이소 · 립 슬리핑 마스크 베리",
+          "brand": "다이소",
+          "product": "립 슬리핑 마스크 베리",
+          "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1050179",
+          "aff": false,
+          "img": "items/049/2.webp",
+          "no": "049",
+          "cat": "fashion",
+          "issue": "다이소 겨울 입술",
+          "idx": 2
+        },
+        {
+          "name": "다이소 · 베리썸 글램립오일",
+          "brand": "다이소",
+          "product": "베리썸 글램립오일",
+          "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1067861",
+          "aff": false,
+          "img": "items/049/3.webp",
+          "no": "049",
+          "cat": "fashion",
+          "issue": "다이소 겨울 입술",
+          "idx": 3
+        },
+        {
+          "name": "다이소 · VT 리들샷 립플럼퍼 밀키블러",
+          "brand": "다이소",
+          "product": "VT 리들샷 립플럼퍼 밀키블러",
+          "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1075309",
+          "aff": false,
+          "img": "items/049/4.webp",
+          "no": "049",
+          "cat": "fashion",
+          "issue": "다이소 겨울 입술",
+          "idx": 4
+        },
+        {
+          "name": "다이소 · 바세린 프로텍팅 젤리 50ml",
+          "brand": "다이소",
+          "product": "바세린 프로텍팅 젤리 50ml",
+          "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1038434",
+          "aff": false,
+          "img": "items/049/5.webp",
+          "no": "049",
+          "cat": "fashion",
+          "issue": "다이소 겨울 입술",
+          "idx": 5
+        },
+        {
+          "name": "다이소 · 뮤겟바닐라 모스트 퍼퓸 핸드크림",
+          "brand": "다이소",
+          "product": "뮤겟바닐라 모스트 퍼퓸 핸드크림",
+          "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1041809",
+          "aff": false,
+          "img": "items/049/6.webp",
+          "no": "049",
+          "cat": "fashion",
+          "issue": "다이소 겨울 입술",
+          "idx": 6
+        }
+      ]
+    },
+    {
       "no": "048",
       "title": "겨울 니트",
       "date": "2026-11-27",
@@ -177,6 +260,78 @@
     }
   ],
   "items": [
+    {
+      "name": "다이소 · 후시덤 큐어 립 마스크",
+      "brand": "다이소",
+      "product": "후시덤 큐어 립 마스크",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1079336",
+      "aff": false,
+      "img": "items/049/1.webp",
+      "no": "049",
+      "cat": "fashion",
+      "issue": "다이소 겨울 입술",
+      "idx": 1
+    },
+    {
+      "name": "다이소 · 립 슬리핑 마스크 베리",
+      "brand": "다이소",
+      "product": "립 슬리핑 마스크 베리",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1050179",
+      "aff": false,
+      "img": "items/049/2.webp",
+      "no": "049",
+      "cat": "fashion",
+      "issue": "다이소 겨울 입술",
+      "idx": 2
+    },
+    {
+      "name": "다이소 · 베리썸 글램립오일",
+      "brand": "다이소",
+      "product": "베리썸 글램립오일",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1067861",
+      "aff": false,
+      "img": "items/049/3.webp",
+      "no": "049",
+      "cat": "fashion",
+      "issue": "다이소 겨울 입술",
+      "idx": 3
+    },
+    {
+      "name": "다이소 · VT 리들샷 립플럼퍼 밀키블러",
+      "brand": "다이소",
+      "product": "VT 리들샷 립플럼퍼 밀키블러",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1075309",
+      "aff": false,
+      "img": "items/049/4.webp",
+      "no": "049",
+      "cat": "fashion",
+      "issue": "다이소 겨울 입술",
+      "idx": 4
+    },
+    {
+      "name": "다이소 · 바세린 프로텍팅 젤리 50ml",
+      "brand": "다이소",
+      "product": "바세린 프로텍팅 젤리 50ml",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1038434",
+      "aff": false,
+      "img": "items/049/5.webp",
+      "no": "049",
+      "cat": "fashion",
+      "issue": "다이소 겨울 입술",
+      "idx": 5
+    },
+    {
+      "name": "다이소 · 뮤겟바닐라 모스트 퍼퓸 핸드크림",
+      "brand": "다이소",
+      "product": "뮤겟바닐라 모스트 퍼퓸 핸드크림",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1041809",
+      "aff": false,
+      "img": "items/049/6.webp",
+      "no": "049",
+      "cat": "fashion",
+      "issue": "다이소 겨울 입술",
+      "idx": 6
+    },
     {
       "name": "어랜 · Poppy hairy knit",
       "brand": "어랜",
