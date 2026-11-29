@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "notice": "",
   "social": [
     {
@@ -9,6 +9,89 @@
     }
   ],
   "issues": [
+    {
+      "no": "050",
+      "title": "목도리",
+      "date": "2026-12-01",
+      "cat": "fashion",
+      "permalink": "https://www.instagram.com/p/DgUtgG-kkmc/",
+      "media_id": "",
+      "cover": "covers/050.webp",
+      "items": [
+        {
+          "name": "터치소울 · 소프트 터치풀 롱 머플러",
+          "brand": "터치소울",
+          "product": "소프트 터치풀 롱 머플러",
+          "url": "https://www.29cm.co.kr/products/2313369",
+          "aff": false,
+          "img": "items/050/1.webp",
+          "no": "050",
+          "cat": "fashion",
+          "issue": "목도리",
+          "idx": 1
+        },
+        {
+          "name": "더스 · 키바 퍼 머플러",
+          "brand": "더스",
+          "product": "키바 퍼 머플러",
+          "url": "https://www.29cm.co.kr/products/3617868",
+          "aff": false,
+          "img": "items/050/2.webp",
+          "no": "050",
+          "cat": "fashion",
+          "issue": "목도리",
+          "idx": 2
+        },
+        {
+          "name": "락피쉬웨더웨어 · FLUFFY SCARF",
+          "brand": "락피쉬웨더웨어",
+          "product": "FLUFFY SCARF",
+          "url": "https://www.29cm.co.kr/products/1732224",
+          "aff": false,
+          "img": "items/050/3.webp",
+          "no": "050",
+          "cat": "fashion",
+          "issue": "목도리",
+          "idx": 3
+        },
+        {
+          "name": "아워호프 · Wool Hooded Muffler",
+          "brand": "아워호프",
+          "product": "Wool Hooded Muffler",
+          "url": "https://www.29cm.co.kr/products/3606304",
+          "aff": false,
+          "img": "items/050/4.webp",
+          "no": "050",
+          "cat": "fashion",
+          "issue": "목도리",
+          "idx": 4
+        },
+        {
+          "name": "올인컴플리트 · Boucle Tassel Muffler",
+          "brand": "올인컴플리트",
+          "product": "Boucle Tassel Muffler",
+          "url": "https://www.29cm.co.kr/products/2292044",
+          "aff": false,
+          "img": "items/050/5.webp",
+          "no": "050",
+          "cat": "fashion",
+          "issue": "목도리",
+          "idx": 5
+        },
+        {
+          "name": "이아 · ROY Cashmere Scarf",
+          "brand": "이아",
+          "product": "ROY Cashmere Scarf",
+          "url": "https://www.29cm.co.kr/products/2938035",
+          "aff": false,
+          "img": "items/050/6.webp",
+          "no": "050",
+          "cat": "fashion",
+          "issue": "목도리",
+          "idx": 6
+        }
+      ]
+    },
     {
       "no": "049",
       "title": "다이소 겨울 입술",
@@ -260,6 +343,78 @@
     }
   ],
   "items": [
+    {
+      "name": "터치소울 · 소프트 터치풀 롱 머플러",
+      "brand": "터치소울",
+      "product": "소프트 터치풀 롱 머플러",
+      "url": "https://www.29cm.co.kr/products/2313369",
+      "aff": false,
+      "img": "items/050/1.webp",
+      "no": "050",
+      "cat": "fashion",
+      "issue": "목도리",
+      "idx": 1
+    },
+    {
+      "name": "더스 · 키바 퍼 머플러",
+      "brand": "더스",
+      "product": "키바 퍼 머플러",
+      "url": "https://www.29cm.co.kr/products/3617868",
+      "aff": false,
+      "img": "items/050/2.webp",
+      "no": "050",
+      "cat": "fashion",
+      "issue": "목도리",
+      "idx": 2
+    },
+    {
+      "name": "락피쉬웨더웨어 · FLUFFY SCARF",
+      "brand": "락피쉬웨더웨어",
+      "product": "FLUFFY SCARF",
+      "url": "https://www.29cm.co.kr/products/1732224",
+      "aff": false,
+      "img": "items/050/3.webp",
+      "no": "050",
+      "cat": "fashion",
+      "issue": "목도리",
+      "idx": 3
+    },
+    {
+      "name": "아워호프 · Wool Hooded Muffler",
+      "brand": "아워호프",
+      "product": "Wool Hooded Muffler",
+      "url": "https://www.29cm.co.kr/products/3606304",
+      "aff": false,
+      "img": "items/050/4.webp",
+      "no": "050",
+      "cat": "fashion",
+      "issue": "목도리",
+      "idx": 4
+    },
+    {
+      "name": "올인컴플리트 · Boucle Tassel Muffler",
+      "brand": "올인컴플리트",
+      "product": "Boucle Tassel Muffler",
+      "url": "https://www.29cm.co.kr/products/2292044",
+      "aff": false,
+      "img": "items/050/5.webp",
+      "no": "050",
+      "cat": "fashion",
+      "issue": "목도리",
+      "idx": 5
+    },
+    {
+      "name": "이아 · ROY Cashmere Scarf",
+      "brand": "이아",
+      "product": "ROY Cashmere Scarf",
+      "url": "https://www.29cm.co.kr/products/2938035",
+      "aff": false,
+      "img": "items/050/6.webp",
+      "no": "050",
+      "cat": "fashion",
+      "issue": "목도리",
+      "idx": 6
+    },
     {
       "name": "다이소 · 후시덤 큐어 립 마스크",
       "brand": "다이소",
