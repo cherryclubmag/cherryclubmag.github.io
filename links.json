@@ -10,6 +10,89 @@
   ],
   "issues": [
     {
+      "no": "082",
+      "title": "캔들 디퓨저",
+      "date": "2027-01-17",
+      "cat": "fashion",
+      "permalink": "",
+      "media_id": "",
+      "cover": "covers/082.webp",
+      "items": [
+        {
+          "name": "다이소 · 컬러캔들 핑크오션 향",
+          "brand": "다이소",
+          "product": "컬러캔들 핑크오션 향",
+          "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1030434",
+          "aff": false,
+          "img": "items/082/1.webp",
+          "no": "082",
+          "cat": "fashion",
+          "issue": "캔들 디퓨저",
+          "idx": 1
+        },
+        {
+          "name": "다이소 · 컬러캔들 라벤더 향",
+          "brand": "다이소",
+          "product": "컬러캔들 라벤더 향",
+          "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1030433",
+          "aff": false,
+          "img": "items/082/2.webp",
+          "no": "082",
+          "cat": "fashion",
+          "issue": "캔들 디퓨저",
+          "idx": 2
+        },
+        {
+          "name": "다이소 · 컬러캔들 미모사 향",
+          "brand": "다이소",
+          "product": "컬러캔들 미모사 향",
+          "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1030436",
+          "aff": false,
+          "img": "items/082/3.webp",
+          "no": "082",
+          "cat": "fashion",
+          "issue": "캔들 디퓨저",
+          "idx": 3
+        },
+        {
+          "name": "다이소 · 쿤달 디퓨저 스위트체리",
+          "brand": "다이소",
+          "product": "쿤달 디퓨저 스위트체리",
+          "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1059730",
+          "aff": false,
+          "img": "items/082/4.webp",
+          "no": "082",
+          "cat": "fashion",
+          "issue": "캔들 디퓨저",
+          "idx": 4
+        },
+        {
+          "name": "다이소 · 쿤달 디퓨저 소프트파우더",
+          "brand": "다이소",
+          "product": "쿤달 디퓨저 소프트파우더",
+          "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1059731",
+          "aff": false,
+          "img": "items/082/5.webp",
+          "no": "082",
+          "cat": "fashion",
+          "issue": "캔들 디퓨저",
+          "idx": 5
+        },
+        {
+          "name": "다이소 · 파센트 방향제 체리블라썸",
+          "brand": "다이소",
+          "product": "파센트 방향제 체리블라썸",
+          "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1041712",
+          "aff": false,
+          "img": "items/082/6.webp",
+          "no": "082",
+          "cat": "fashion",
+          "issue": "캔들 디퓨저",
+          "idx": 6
+        }
+      ]
+    },
+    {
       "no": "081",
       "title": "리본 헤어",
       "date": "2027-01-16",
@@ -592,6 +675,78 @@
     }
   ],
   "items": [
+    {
+      "name": "다이소 · 컬러캔들 핑크오션 향",
+      "brand": "다이소",
+      "product": "컬러캔들 핑크오션 향",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1030434",
+      "aff": false,
+      "img": "items/082/1.webp",
+      "no": "082",
+      "cat": "fashion",
+      "issue": "캔들 디퓨저",
+      "idx": 1
+    },
+    {
+      "name": "다이소 · 컬러캔들 라벤더 향",
+      "brand": "다이소",
+      "product": "컬러캔들 라벤더 향",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1030433",
+      "aff": false,
+      "img": "items/082/2.webp",
+      "no": "082",
+      "cat": "fashion",
+      "issue": "캔들 디퓨저",
+      "idx": 2
+    },
+    {
+      "name": "다이소 · 컬러캔들 미모사 향",
+      "brand": "다이소",
+      "product": "컬러캔들 미모사 향",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1030436",
+      "aff": false,
+      "img": "items/082/3.webp",
+      "no": "082",
+      "cat": "fashion",
+      "issue": "캔들 디퓨저",
+      "idx": 3
+    },
+    {
+      "name": "다이소 · 쿤달 디퓨저 스위트체리",
+      "brand": "다이소",
+      "product": "쿤달 디퓨저 스위트체리",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1059730",
+      "aff": false,
+      "img": "items/082/4.webp",
+      "no": "082",
+      "cat": "fashion",
+      "issue": "캔들 디퓨저",
+      "idx": 4
+    },
+    {
+      "name": "다이소 · 쿤달 디퓨저 소프트파우더",
+      "brand": "다이소",
+      "product": "쿤달 디퓨저 소프트파우더",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1059731",
+      "aff": false,
+      "img": "items/082/5.webp",
+      "no": "082",
+      "cat": "fashion",
+      "issue": "캔들 디퓨저",
+      "idx": 5
+    },
+    {
+      "name": "다이소 · 파센트 방향제 체리블라썸",
+      "brand": "다이소",
+      "product": "파센트 방향제 체리블라썸",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1041712",
+      "aff": false,
+      "img": "items/082/6.webp",
+      "no": "082",
+      "cat": "fashion",
+      "issue": "캔들 디퓨저",
+      "idx": 6
+    },
     {
       "name": "쎄꼰도 · Ribbon Hairpin Yumi",
       "brand": "쎄꼰도",
