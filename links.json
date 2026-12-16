@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-16",
   "notice": "",
   "social": [
     {
@@ -9,6 +9,89 @@
     }
   ],
   "issues": [
+    {
+      "no": "081",
+      "title": "리본 헤어",
+      "date": "2027-01-16",
+      "cat": "fashion",
+      "permalink": "",
+      "media_id": "",
+      "cover": "covers/081.webp",
+      "items": [
+        {
+          "name": "쎄꼰도 · Ribbon Hairpin Yumi",
+          "brand": "쎄꼰도",
+          "product": "Ribbon Hairpin Yumi",
+          "url": "https://www.29cm.co.kr/products/1350539",
+          "aff": false,
+          "img": "items/081/1.webp",
+          "no": "081",
+          "cat": "fashion",
+          "issue": "리본 헤어",
+          "idx": 1
+        },
+        {
+          "name": "오블라 · Classique Velvet Ribbon Pin",
+          "brand": "오블라",
+          "product": "Classique Velvet Ribbon Pin",
+          "url": "https://www.29cm.co.kr/products/2269706",
+          "aff": false,
+          "img": "items/081/2.webp",
+          "no": "081",
+          "cat": "fashion",
+          "issue": "리본 헤어",
+          "idx": 2
+        },
+        {
+          "name": "쎄꼰도 · Holiday Velvet Ribbon Joy",
+          "brand": "쎄꼰도",
+          "product": "Holiday Velvet Ribbon Joy",
+          "url": "https://www.29cm.co.kr/products/2331946",
+          "aff": false,
+          "img": "items/081/3.webp",
+          "no": "081",
+          "cat": "fashion",
+          "issue": "리본 헤어",
+          "idx": 3
+        },
+        {
+          "name": "삭스어필 · NAT 캣 리본 헤어클립",
+          "brand": "삭스어필",
+          "product": "NAT 캣 리본 헤어클립",
+          "url": "https://www.29cm.co.kr/products/4233826",
+          "aff": false,
+          "img": "items/081/4.webp",
+          "no": "081",
+          "cat": "fashion",
+          "issue": "리본 헤어",
+          "idx": 4
+        },
+        {
+          "name": "노컨텐츠 · Ribbon Jewel Pin Dark",
+          "brand": "노컨텐츠",
+          "product": "Ribbon Jewel Pin Dark",
+          "url": "https://www.29cm.co.kr/products/3604468",
+          "aff": false,
+          "img": "items/081/5.webp",
+          "no": "081",
+          "cat": "fashion",
+          "issue": "리본 헤어",
+          "idx": 5
+        },
+        {
+          "name": "하스 · Basic Black Ribbon Pin",
+          "brand": "하스",
+          "product": "Basic Black Ribbon Pin",
+          "url": "https://www.29cm.co.kr/products/2437598",
+          "aff": false,
+          "img": "items/081/6.webp",
+          "no": "081",
+          "cat": "fashion",
+          "issue": "리본 헤어",
+          "idx": 6
+        }
+      ]
+    },
     {
       "no": "052",
       "title": "겨울 부츠",
@@ -509,6 +592,78 @@
     }
   ],
   "items": [
+    {
+      "name": "쎄꼰도 · Ribbon Hairpin Yumi",
+      "brand": "쎄꼰도",
+      "product": "Ribbon Hairpin Yumi",
+      "url": "https://www.29cm.co.kr/products/1350539",
+      "aff": false,
+      "img": "items/081/1.webp",
+      "no": "081",
+      "cat": "fashion",
+      "issue": "리본 헤어",
+      "idx": 1
+    },
+    {
+      "name": "오블라 · Classique Velvet Ribbon Pin",
+      "brand": "오블라",
+      "product": "Classique Velvet Ribbon Pin",
+      "url": "https://www.29cm.co.kr/products/2269706",
+      "aff": false,
+      "img": "items/081/2.webp",
+      "no": "081",
+      "cat": "fashion",
+      "issue": "리본 헤어",
+      "idx": 2
+    },
+    {
+      "name": "쎄꼰도 · Holiday Velvet Ribbon Joy",
+      "brand": "쎄꼰도",
+      "product": "Holiday Velvet Ribbon Joy",
+      "url": "https://www.29cm.co.kr/products/2331946",
+      "aff": false,
+      "img": "items/081/3.webp",
+      "no": "081",
+      "cat": "fashion",
+      "issue": "리본 헤어",
+      "idx": 3
+    },
+    {
+      "name": "삭스어필 · NAT 캣 리본 헤어클립",
+      "brand": "삭스어필",
+      "product": "NAT 캣 리본 헤어클립",
+      "url": "https://www.29cm.co.kr/products/4233826",
+      "aff": false,
+      "img": "items/081/4.webp",
+      "no": "081",
+      "cat": "fashion",
+      "issue": "리본 헤어",
+      "idx": 4
+    },
+    {
+      "name": "노컨텐츠 · Ribbon Jewel Pin Dark",
+      "brand": "노컨텐츠",
+      "product": "Ribbon Jewel Pin Dark",
+      "url": "https://www.29cm.co.kr/products/3604468",
+      "aff": false,
+      "img": "items/081/5.webp",
+      "no": "081",
+      "cat": "fashion",
+      "issue": "리본 헤어",
+      "idx": 5
+    },
+    {
+      "name": "하스 · Basic Black Ribbon Pin",
+      "brand": "하스",
+      "product": "Basic Black Ribbon Pin",
+      "url": "https://www.29cm.co.kr/products/2437598",
+      "aff": false,
+      "img": "items/081/6.webp",
+      "no": "081",
+      "cat": "fashion",
+      "issue": "리본 헤어",
+      "idx": 6
+    },
     {
       "name": "사뿐 · 호레인 삭스 앵클부츠",
       "brand": "사뿐",
